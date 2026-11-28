@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 400" width="100%" height="100%">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#050811" />
+      <stop offset="60%" stop-color="#0B1120" />
+      <stop offset="100%" stop-color="#070C18" />
+    </linearGradient>
+    <linearGradient id="textEmerald" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#34D399" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+    <linearGradient id="subtleLine" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1E293B" stop-opacity="0" />
+      <stop offset="50%" stop-color="#34D399" stop-opacity="0.8" />
+      <stop offset="100%" stop-color="#1E293B" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1200" height="400" fill="url(#bgGrad)" />
+
+  <!-- Subtle Tactical Grid Overlay -->
+  <line x1="0" y1="80" x2="1200" y2="80" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 8" opacity="0.3" />
+  <line x1="0" y1="320" x2="1200" y2="320" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 8" opacity="0.3" />
+  <line x1="200" y1="0" x2="200" y2="400" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 8" opacity="0.3" />
+  <line x1="1000" y1="0" x2="1000" y2="400" stroke="#1E293B" stroke-width="1" stroke-dasharray="4 8" opacity="0.3" />
+
+  <!-- Header Accent Line -->
+  <line x1="100" y1="60" x2="1100" y2="60" stroke="url(#subtleLine)" stroke-width="1.5" />
+
+  <!-- Badge Top -->
+  <rect x="100" y="90" width="230" height="28" rx="6" fill="#0F172A" stroke="#334155" stroke-width="1"/>
+  <circle cx="116" cy="104" r="4" fill="#10B981" />
+  <text x="130" y="108" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600" letter-spacing="1.5">INTELLIGENCE GRADE OSINT</text>
+
+  <!-- Main Headline -->
+  <text x="100" y="175" fill="#FFFFFF" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="52" font-weight="800" letter-spacing="-1">
+    OSINT Intelligence Analyst
+  </text>
+
+  <!-- Subtitle -->
+  <text x="100" y="215" fill="#94A3B8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="20" font-weight="400">
+    Lawful Digital Investigations, Attack Surface Reconnaissance &amp; Defensible Reporting
+  </text>
+
+  <!-- Feature Tags / Capabilities -->
+  <g transform="translate(100, 260)">
+    <rect x="0" y="0" width="165" height="36" rx="8" fill="#0B132B" stroke="#059669" stroke-width="1.2"/>
+    <text x="18" y="23" fill="#34D399" font-family="monospace" font-size="13" font-weight="600">⚡ 7-Phase Cycle</text>
+
+    <rect x="180" y="0" width="180" height="36" rx="8" fill="#0B132B" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="198" y="23" fill="#38BDF8" font-family="monospace" font-size="13" font-weight="600">🛡️ NATO 6x6 Doctrine</text>
+
+    <rect x="375" y="0" width="175" height="36" rx="8" fill="#0B132B" stroke="#6366F1" stroke-width="1.2"/>
+    <text x="393" y="23" fill="#A5B4FC" font-family="monospace" font-size="13" font-weight="600">🔍 Passive DNS &amp; CT</text>
+
+    <rect x="565" y="0" width="160" height="36" rx="8" fill="#0B132B" stroke="#F59E0B" stroke-width="1.2"/>
+    <text x="583" y="23" fill="#FCD34D" font-family="monospace" font-size="13" font-weight="600">📑 15 Hands-on Labs</text>
+  </g>
+
+  <!-- Right Visual Radar Graphic -->
+  <g transform="translate(1020, 200)">
+    <circle cx="0" cy="0" r="140" fill="none" stroke="#1E293B" stroke-width="1.5" stroke-dasharray="4 8" opacity="0.6"/>
+    <circle cx="0" cy="0" r="100" fill="none" stroke="#334155" stroke-width="1.5" opacity="0.5"/>
+    <circle cx="0" cy="0" r="60" fill="none" stroke="#10B981" stroke-width="2" stroke-dasharray="6 6"/>
+    <circle cx="0" cy="0" r="15" fill="#059669" />
+    <line x1="-120" y1="0" x2="120" y2="0" stroke="#34D399" stroke-width="1.5" opacity="0.7"/>
+    <line x1="0" y1="-120" x2="0" y2="120" stroke="#34D399" stroke-width="1.5" opacity="0.7"/>
+  </g>
+
+  <!-- Bottom Accent Line -->
+  <line x1="100" y1="360" x2="1100" y2="360" stroke="url(#subtleLine)" stroke-width="1.5" />
+</svg>
